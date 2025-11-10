@@ -5,3 +5,14 @@ git status
 git add <fileName> || .(all files)
 git commit -m <message>
 
+git log (history)
+
+git checkout <hash/branch>
+git checkout -f main
+git branch -M main
+
+git remote add origin <url>
+git push -u origin main
+
+git branch <branch-name>
+git checkout -b <branch-name>

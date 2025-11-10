@@ -1,0 +1,7 @@
+git init
+git config --global init.defaultBranch <name>
+git status
+
+git add <fileName> || .(all files)
+git commit -m <message>
+
